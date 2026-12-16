@@ -1,6 +1,7 @@
-
+""""Corn crop module."""
 
 from farm.crop import Crop
+
 class Corn(Crop):
     """A corn crop."""
 
